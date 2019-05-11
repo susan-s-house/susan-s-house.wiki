@@ -42,3 +42,5 @@ The third one will be the PRIVILEGE one which will represent the privileges of e
 
 
 ## **Risk Management**
+
+<a href="https://send.magicode.me/send-file/file/2653b8699b49844f2bbd19e7780909f9f2587044/view" border="0" alt="ClassDiagram" /></a>
