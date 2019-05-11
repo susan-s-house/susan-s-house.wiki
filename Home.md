@@ -42,4 +42,4 @@ The third one will be the PRIVILEGE one which will represent the privileges of e
 
 
 ## **Risk Management**
-<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up1/idf2m0znzmkm.png" border="0" alt="risk management" /></a>
+<a href="http://www.siz.co.il/"><img src="http://up419.siz.co.il/up3/mlmnbdnzrwhi.png" border="0" alt="risk management" /></a>
